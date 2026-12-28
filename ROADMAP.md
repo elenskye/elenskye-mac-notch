@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | P0 | 对齐需求、建仓库、摆视觉方向 | `docs/decisions.md`、`prototype/directions/` | 已完成；视觉定 C「夜读」 |
 | P1 | 竞品反证、接口证据、立项建议 | `docs/research/` | 已完成；建议缩小范围，站主定坚持自建外壳 |
-| P2 | 产品和架构文档 | `docs/product.md`、`docs/architecture.md` | 未开始 |
+| P2 | 产品和架构文档 | `docs/product.md`、`docs/architecture.md` | 已完成 |
 | P3 | 高还原原型、收尾 | `prototype/notch/`、云端画布 | 未开始 |
 
 **闸门**：P1 结尾给立项 / 不立项 / 缩小范围的建议。建议不立项而站主同意，就停在 P1。
@@ -17,4 +17,4 @@
 
 ## 以后
 
-回 Mac 后的分阶段清单由 P2 写进 `docs/architecture.md`。第一阶段只验证原生窗口和真实信号。
+回 Mac 后分四个阶段，清单和验收在 `docs/architecture.md` 第八节。第一阶段只验证原生窗口和真实信号，P1 的三个实验同时跑，结果可能让外壳停在那里。

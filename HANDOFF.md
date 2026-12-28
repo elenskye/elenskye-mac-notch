@@ -1,16 +1,15 @@
 # HANDOFF
 
-## 现状（2026-12-28，v0.1.0 P1 做完）
+## 现状（2026-12-28，v0.1.0 P2 做完）
 
-- P1 建议缩小范围（`docs/research/recommendation.md`）；站主定了**坚持自建外壳**，适配器仍排第一。视觉定 C「夜读」，完全不打断。都在 `docs/decisions.md`。
-- 竞品反证在 `docs/research/competitors.md`，接口证据在 `docs/research/interfaces.md`；预调研已并入并删除。
-- 没有代码，没碰别的仓库。
+- 产品在 `docs/product.md`，架构在 `docs/architecture.md`。没有代码，没碰别的仓库。
+- P2 里站主新定三件（`docs/decisions.md`）：待核对不算「等我」；只在有刘海的屏显示；全屏时不显示。
 
 ## 自检
 
-- 三个仓库的引用照 `interfaces.md` 开头的提交核过，Pith 全部、Pomelo 和 Engine 抽查了要紧的。
-- 竞品由子代理核实，要紧的几条（Atoll、Coucou、MCPProxy、Mac MCP、Vibe Island、CodeIsland）回到源码或官方页抽查过；其余没有逐条复查。
-- 官方页链接能打开。GitHub 的网页在这个容器里打不开，改用克隆的源码核；只看简介的几个同名仓库没有克隆。
+- 架构文档的外部链接逐个打开过；三个 JSON 例子能解析；新引的源码行号回到 `interfaces.md` 开头的提交核过。
+- Apple 文档由子代理查，要紧的几条回原文抽查过，其余没有逐条复查。Apple 开发者论坛打不开，没有引用。
+- 什么都没在 Mac 上跑过。没核实的系统限制汇总在 `docs/architecture.md` 第九节。
 
 ## 没做完的
 
@@ -19,4 +18,9 @@
 
 ## 下一期
 
-P2，照 `docs/plans/phase-2.md`。
+P3，照 `docs/plans/phase-3.md`。模拟数据照 `docs/architecture.md` 第二、三节的格式和状态。画板 C 之后改过的，以 `docs/product.md` 为准：
+
+- 收起时左侧是「最近 15 分钟用过」，不是「在场」；右侧只有一个信号色的数字。
+- 入库的大数字用信号色，旁边多一个平常颜色的待核对小数字。
+- 全屏时整个不显示；固定后再点一次才收，点别处不收。
+- 键盘操作只是原型的要求，原生首版没有。
