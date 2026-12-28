@@ -1,0 +1,19 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-12-28T08:00:00Z"},
+  "title": "Mac Notch 视觉方向",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1512, "h": 900, "title": "A 原生黑"},
+    "B-paper-slip.dc.html": {"x": 1592, "y": 0, "w": 1512, "h": 900, "title": "B 纸签"},
+    "C-night-reading.dc.html": {"x": 0, "y": 1020, "w": 1512, "h": 900, "title": "C 夜读"},
+    "D-pulse-thread.dc.html": {"x": 1592, "y": 1020, "w": 1512, "h": 900, "title": "D 脉"}
+  },
+  "order": ["Main.dc.html", "B-paper-slip.dc.html", "C-night-reading.dc.html", "D-pulse-thread.dc.html"],
+  "notes": {
+    "heading": {"x": 0, "y": -300, "text": "Mac Notch 视觉方向", "kind": "title1", "maxW": 3104},
+    "how": {"x": -460, "y": 0, "w": 380, "text": "四个方向，内容一样，只有视觉语言不同。\n\n挑一个，或者混着要（比如 A 的壳 + B 的数字）。\n\n全部是模拟数据，没有接任何真实信号。", "color": "gray"}
+  },
+  "designSystems": []
+}

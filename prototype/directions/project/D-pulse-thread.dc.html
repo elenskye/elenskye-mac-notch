@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>D 脉</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.walk{animation:walk 6s linear infinite}
+.pluck{animation:pluck 5s linear infinite}
+.flash{animation:flash 5s ease-out infinite}
+.rise{animation:rise 7s cubic-bezier(.2,.9,.3,1) infinite}
+.fade{animation:fade 7s ease-out infinite}
+@keyframes walk{0%,8%{transform:translateX(216px)}72%,100%{transform:translateX(-16px)}}
+@keyframes pluck{0%,8%{transform:scaleY(.01)}10%{transform:scaleY(1)}13%{transform:scaleY(-.7)}16%{transform:scaleY(.45)}19%{transform:scaleY(-.25)}22%,100%{transform:scaleY(.01)}}
+@keyframes flash{0%,8%{opacity:1}11%{opacity:.35}16%,100%{opacity:1}}
+@keyframes rise{0%,6%{transform:scaleY(.01)}13%,100%{transform:scaleY(1)}}
+@keyframes fade{0%,9%{opacity:0}16%,100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.walk,.pluck,.flash,.rise,.fade{animation:none}}
+</style>
+</helmet>
+<div style="width: 1512px; height: 900px; box-sizing: border-box; background: #172125; display: flex; flex-direction: column; gap: 10px; font-family: Inter, 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; font-variant-numeric: tabular-nums; line-height: 1.35">
+<div style="position: relative; height: 150px; background: #2E4147; overflow: hidden">
+<div style="height: 38px; background: #223136; display: flex; justify-content: space-between; align-items: center; padding: 0 18px; font-size: 13px; color: #EEF3F3">
+<div style="display: flex; align-items: center; gap: 20px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #EEF3F3"></span><span style="font-weight: 700">Pith</span><span>文件</span><span>编辑</span><span>显示</span><span>窗口</span></div>
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" width="58" height="16" viewBox="0 0 58 16" fill="none" stroke="#EEF3F3" stroke-width="1.4" stroke-linecap="round"><path d="M1 6.5c4-4 11-4 15 0M4 9.5c3-2.5 6-2.5 9 0M8.5 13h.01"></path><rect x="31" y="3.5" width="21" height="10" rx="3"></rect><path d="M34 7v3M37 7v3M40 7v3M43 7v3M55 7.5v2"></path></svg><span>12月28日 周一 15:42</span></div>
+</div>
+<span style="position: absolute; left: 18px; top: 50px; font-size: 11px; color: #A9B8BB">收起</span>
+<svg aria-hidden="true" width="200" height="60" viewBox="0 0 200 60" fill="none" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 456px; top: 0; -webkit-mask-image: linear-gradient(to right, transparent 0, #0009 52px, transparent 52px, transparent 68px, #000a 68px, #000c 92px, transparent 92px, transparent 108px, #000c 108px, #000e 132px, transparent 132px, transparent 148px, #000 148px); mask-image: linear-gradient(to right, transparent 0, #0009 52px, transparent 52px, transparent 68px, #000a 68px, #000c 92px, transparent 92px, transparent 108px, #000c 108px, #000e 132px, transparent 132px, transparent 148px, #000 148px)"><g class="walk" style="transform: translateX(176px)"><path d="M-400 38H-13M13 38H400" stroke="#C9D6D8" stroke-width="1.3"></path><path d="M-13 38c4 0 5-3 7-3s2 5 3 5l3-15 3 17c1-1 2-4 10-4" stroke="#F4E8C8" stroke-width="1.8" opacity="1"></path></g></svg>
+<svg role="img" aria-label="在场：Claude、Codex、Muse" width="200" height="60" viewBox="0 0 200 60" fill="none" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 456px; top: 0"><path d="M52 38c13 0 14-13 8-13s-5 13 8 13" stroke="#C39BFF" stroke-width="1.6"></path><path d="M92 38c13 0 14-13 8-13s-5 13 8 13" stroke="#5E92FF" stroke-width="1.6"></path><path d="M132 38c13 0 14-13 8-13s-5 13 8 13" stroke="#F4E8C8" stroke-width="1.6"></path></svg><svg aria-hidden="true" width="100" height="60" viewBox="0 0 100 60" fill="none" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 856px; top: 0"><path d="M0 38H60c14 0 14-19 28-19" stroke="#C9D6D8" stroke-width="1.3"></path></svg><span aria-label="入库待处理 3" style="position: absolute; left: 950px; top: 0; line-height: 38px; font-size: 14px; font-weight: 600; color: #FFFFFF">3</span><div style="position: absolute; left: 656px; top: 0; width: 200px; height: 38px; background: #000000; border-radius: 0 0 11px 11px"></div>
+</div>
+<div style="position: relative; height: 150px; background: #2E4147; overflow: hidden">
+<div style="height: 38px; background: #223136; display: flex; justify-content: space-between; align-items: center; padding: 0 18px; font-size: 13px; color: #EEF3F3">
+<div style="display: flex; align-items: center; gap: 20px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #EEF3F3"></span><span style="font-weight: 700">Pith</span><span>文件</span><span>编辑</span><span>显示</span><span>窗口</span></div>
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" width="58" height="16" viewBox="0 0 58 16" fill="none" stroke="#EEF3F3" stroke-width="1.4" stroke-linecap="round"><path d="M1 6.5c4-4 11-4 15 0M4 9.5c3-2.5 6-2.5 9 0M8.5 13h.01"></path><rect x="31" y="3.5" width="21" height="10" rx="3"></rect><path d="M34 7v3M37 7v3M40 7v3M43 7v3M55 7.5v2"></path></svg><span>12月28日 周一 15:42</span></div>
+</div>
+<span style="position: absolute; left: 18px; top: 50px; font-size: 11px; color: #A9B8BB">等我</span>
+<svg aria-hidden="true" width="200" height="60" viewBox="0 0 200 60" fill="none" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 456px; top: 0; -webkit-mask-image: linear-gradient(to right, transparent 0, #0009 52px, transparent 52px, transparent 68px, #000a 68px, #000c 92px, transparent 92px, transparent 108px, #000c 108px, #000e 132px, transparent 132px, transparent 148px, #000 148px); mask-image: linear-gradient(to right, transparent 0, #0009 52px, transparent 52px, transparent 68px, #000a 68px, #000c 92px, transparent 92px, transparent 108px, #000c 108px, #000e 132px, transparent 132px, transparent 148px, #000 148px)"><path d="M0 38H200" stroke="#C9D6D8" stroke-width="1.3"></path></svg>
+<svg role="img" aria-label="在场：Claude、Codex、Muse" width="200" height="60" viewBox="0 0 200 60" fill="none" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 456px; top: 0"><path d="M52 38c13 0 14-13 8-13s-5 13 8 13" stroke="#C39BFF" stroke-width="1.6"></path><path d="M92 38c13 0 14-13 8-13s-5 13 8 13" stroke="#5E92FF" stroke-width="1.6"></path><path d="M132 38c13 0 14-13 8-13s-5 13 8 13" stroke="#F4E8C8" stroke-width="1.6"></path></svg><svg role="img" aria-label="有一件事在等我" width="100" height="60" viewBox="0 0 100 60" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FF7B3A" stroke-width="2" style="position: absolute; left: 856px; top: 0"><path class="pluck" d="M0 38Q17 14 34 38" vector-effect="non-scaling-stroke" style="transform-origin: 0 38px; transform: scaleY(0.01)"></path><path class="flash" d="M34 38H46c9-4 8-13 0-13s-9 9 0 13c9 4 8 13 0 13s-9-9 0-13" stroke-width="2.4"></path><path d="M46 38H60c14 0 14-19 28-19"></path></svg><span aria-label="入库待处理 3" style="position: absolute; left: 950px; top: 0; line-height: 38px; font-size: 14px; font-weight: 600; color: #FFFFFF">3</span><div style="position: absolute; left: 656px; top: 0; width: 200px; height: 38px; background: #000000; border-radius: 0 0 11px 11px"></div>
+</div>
+<div style="position: relative; height: 544px; background: #2E4147; overflow: hidden">
+<div style="height: 38px; background: #223136; display: flex; justify-content: space-between; align-items: center; padding: 0 18px; font-size: 13px; color: #EEF3F3">
+<div style="display: flex; align-items: center; gap: 20px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #EEF3F3"></span><span style="font-weight: 700">Pith</span><span>文件</span><span>编辑</span><span>显示</span><span>窗口</span></div>
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" width="58" height="16" viewBox="0 0 58 16" fill="none" stroke="#EEF3F3" stroke-width="1.4" stroke-linecap="round"><path d="M1 6.5c4-4 11-4 15 0M4 9.5c3-2.5 6-2.5 9 0M8.5 13h.01"></path><rect x="31" y="3.5" width="21" height="10" rx="3"></rect><path d="M34 7v3M37 7v3M40 7v3M43 7v3M55 7.5v2"></path></svg><span>12月28日 周一 15:42</span></div>
+</div>
+<span style="position: absolute; left: 18px; top: 50px; font-size: 11px; color: #A9B8BB">展开</span>
+<div style="position: absolute; left: 476px; top: 0; width: 560px; box-sizing: border-box; padding: 112px 40px 22px; background: #000000; border-radius: 0 0 26px 26px; display: flex; flex-direction: column; gap: 20px">
+<svg role="img" aria-label="最近五次调用，ChatGPT 那次失败" width="560" height="112" viewBox="0 0 560 112" fill="none" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 0; top: 0"><path d="M180 38H65a25 25 0 0 0 0 50H75M101 88h70M197 88h70M293 88h70M389 88h70M485 88h35" stroke="#6F7D81" stroke-width="1.3"></path><path d="M75 88c4 0 5-3 7-3s2 5 3 5l3-15 3 17c1-1 2-4 10-4" stroke="#F4E8C8" stroke-width="1.7" opacity="1" class="rise" vector-effect="non-scaling-stroke" style="transform-origin: 0 88px"></path><path d="M171 88c4 0 5-3 7-3s2 5 3 5l3-15 3 17c1-1 2-4 10-4" stroke="#5E92FF" stroke-width="1.7" opacity="1"></path><path d="M267 88c4 0 5-3 7-3s2 5 3 5l3-15 3 17c1-1 2-4 10-4" stroke="#C39BFF" stroke-width="1.7" opacity="0.92"></path><path d="M363 88h6l6 13M384 88h5" stroke="#35CF96" stroke-width="1.6"></path><path d="M459 88c4 0 5-3 7-3s2 5 3 5l3-15 3 17c1-1 2-4 10-4" stroke="#86E4FF" stroke-width="1.7" opacity="0.82"></path><path d="M380 38H440c14 0 14-19 28-19" stroke="#6F7D81" stroke-width="1.3"></path></svg>
+<span style="position: absolute; left: 474px; top: 0; line-height: 38px; display: flex; gap: 6px; font-size: 14px; font-weight: 600; color: #FFFFFF">3<span style="font-size: 11px; font-weight: 400; color: #9BA7AA">入库</span></span>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); font-size: 11px; white-space: nowrap">
+<div class="fade" style="display: flex; flex-direction: column; gap: 3px; align-items: center"><span style="display: flex; gap: 5px"><span style="color: #F4E8C8; font-weight: 600">Claude</span><span style="color: #9BA7AA">2 秒</span></span><span style="color: #D5DDDE">pith_save_note</span></div>
+<div style="display: flex; flex-direction: column; gap: 3px; align-items: center"><span style="display: flex; gap: 5px"><span style="color: #5E92FF; font-weight: 600">Codex</span><span style="color: #9BA7AA">9 秒</span></span><span style="color: #D5DDDE">pdf_read</span></div>
+<div style="display: flex; flex-direction: column; gap: 3px; align-items: center"><span style="display: flex; gap: 5px"><span style="color: #C39BFF; font-weight: 600">Muse</span><span style="color: #9BA7AA">41 秒</span></span><span style="color: #D5DDDE">pomelo_todo</span></div>
+<div style="display: flex; flex-direction: column; gap: 3px; align-items: center"><span style="display: flex; gap: 5px"><span style="color: #35CF96; font-weight: 600">ChatGPT</span><span style="color: #9BA7AA">3 分</span></span><span style="color: #D5DDDE">pith_search</span></div>
+<div style="display: flex; flex-direction: column; gap: 3px; align-items: center"><span style="display: flex; gap: 5px"><span style="color: #86E4FF; font-weight: 600">Gemini</span><span style="color: #9BA7AA">7 分</span></span><span style="color: #D5DDDE">web_read</span></div>
+</div>
+<button style="height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; font: inherit; font-size: 13px; font-weight: 600; color: #FF7B3A; cursor: pointer"><svg aria-hidden="true" width="56" height="36" viewBox="0 0 56 36" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FF7B3A" stroke-width="2"><path d="M1 18H28c9-4 8-13 0-13s-9 9 0 13c9 4 8 13 0 13s-9-9 0-13" stroke-width="2.4"></path><path d="M28 18H55"></path></svg><span>ChatGPT 配对 Pith</span><svg aria-hidden="true" width="282" height="12" viewBox="0 0 282 12" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FF7B3A" stroke-width="1.3" style="flex: 1"><path d="M1 6H280M275 1l5 5-5 5"></path></svg></button>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; height: 40px"><span style="width: 68px; font-size: 13px; font-weight: 500; color: #FFFFFF">Pith</span><svg role="img" aria-label="Claude、Codex 在场，云端在线" width="412" height="40" viewBox="0 0 412 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 20H42M58 20H92M108 20H384" stroke="#6F7D81" stroke-width="1.3"></path><path d="M42 20c13 0 14-13 8-13s-5 13 8 13" stroke="#F4E8C8" stroke-width="1.6"></path><path d="M92 20c13 0 14-13 8-13s-5 13 8 13" stroke="#5E92FF" stroke-width="1.6"></path><path d="M388 25h15a5 5 0 0 0 0-10a7 7 0 0 0-13-1a5.5 5.5 0 0 0-2 11z" stroke="#C9D6D8" stroke-width="1.3"></path></svg></div>
+<div style="display: flex; align-items: center; height: 40px"><span style="width: 68px; font-size: 13px; font-weight: 500; color: #FFFFFF">Pomelo</span><svg role="img" aria-label="Muse 在场，云端在线" width="412" height="40" viewBox="0 0 412 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 20H142M158 20H384" stroke="#6F7D81" stroke-width="1.3"></path><path d="M142 20c13 0 14-13 8-13s-5 13 8 13" stroke="#C39BFF" stroke-width="1.6"></path><path d="M388 25h15a5 5 0 0 0 0-10a7 7 0 0 0-13-1a5.5 5.5 0 0 0-2 11z" stroke="#C9D6D8" stroke-width="1.3"></path></svg></div>
+<div style="display: flex; align-items: center; height: 40px"><span style="width: 68px; font-size: 13px; font-weight: 500; color: #FFFFFF">Engine</span><svg role="img" aria-label="最近一次调用 9 秒前" width="340" height="40" viewBox="0 0 340 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 20H37M63 20H262" stroke="#6F7D81" stroke-width="1.3"></path><path d="M37 20c4 0 5-3 7-3s2 5 3 5l3-15 3 17c1-1 2-4 10-4" stroke="#FFFFFF" stroke-width="1.5" opacity="1"></path><text x="272" y="24.5" fill="#9BA7AA" font-size="12">9 秒</text></svg><span style="width: 72px; text-align: right; font-size: 13px; color: #FFFFFF"><span style="font-size: 11px; color: #9BA7AA">24h</span> $0.42</span></div>
+<div style="display: flex; align-items: center; height: 40px; margin-top: 14px"><span style="width: 68px; font-size: 13px; font-weight: 500; color: #9BA7AA">Gemini</span><svg role="img" aria-label="未知：7 分钟没有信号" width="340" height="40" viewBox="0 0 340 40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 20H262" stroke="#6F7D81" stroke-width="1.3" stroke-dasharray="2 7"></path><text x="272" y="24.5" fill="#9BA7AA" font-size="12">7 分</text></svg><span style="width: 72px; text-align: right; font-size: 13px; color: #9BA7AA">?</span></div>
+</div>
+</div>
+</div>
+<span style="padding: 0 18px; font-size: 11px; line-height: 16px; color: #93A2A6">模拟数据 · 未接入真实信号</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1512,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
