@@ -11,7 +11,7 @@
 | 竞品反证、接口证据、立项建议 | `docs/research/` | 已完成（P1） |
 | 产品和架构文档 | `docs/product.md`、`docs/architecture.md` | P2 |
 | 可交互原型的源文件 | `prototype/notch/` | P3 |
-| 视觉方向 | `prototype/directions/` | 进行中 |
+| 视觉方向 | `prototype/directions/` | 已定 C「夜读」 |
 
 ## 文档
 
