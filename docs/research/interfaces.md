@@ -37,7 +37,7 @@
 1. Pith 日志**已经**记连上、断开和进程号，在场不用从零做。
 2. Pomelo 本地 MCP **不知道对面是谁**。不改 Pomelo，它的动态就没有「哪家」。
 3. **agent-engine 没有 MCP 服务**。外部 Agent 经 Pith 的 MCP 调引擎（`agent-engine/README.md:56`、`S/pith_tools/engine.rs:186-192`），所以同一次调用会同时出现在 Pith 和 Engine 的日志里，要去重：`caller` 不是 `pith`、`pomelo` 而 `app` 是 Pith 的，只算一次。
-4. **配对请求不会凭空来**：站主先在 App 里点开 120 秒窗口，外面才能登记、授权（Pith `S/pith_tools/remote/oauth.rs:16,302-306,375`；Pomelo `M/mcp/oauth.rs:29,347,387`）。来了以后 App 自己会跳到最前（Pith `remote/mod.rs:244`；Pomelo `remote.rs:354`）。
+4. **配对请求不会凭空来**：站主先在 App 里点开 120 秒窗口，外面才能登记、授权（Pith `S/pith_tools/remote/oauth.rs:16,302-306,375`；Pomelo `M/mcp/oauth.rs:28,347,387`）。来了以后 App 自己会跳到最前（Pith `remote/mod.rs:244`；Pomelo `remote.rs:354`）。
 
 ## 三、五个问题
 

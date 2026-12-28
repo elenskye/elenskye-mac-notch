@@ -16,7 +16,7 @@
 
 - 没装、没运行任何竞品：Atoll 收起时的真实样子、各家的资源占用和焦点表现都未核实。
 - 站主说的「Agent Notch」「NotchAgent」是哪两个没确认，只列了候选。
-- 视觉方向没定：总控台在云端画布摆，源文件放 `prototype/directions/`，定了写进 `docs/decisions.md`「视觉」。
+- 视觉方向没定：四个方向的源文件已在 `prototype/directions/`，等站主挑，定了写进 `docs/decisions.md`「视觉」。
 
 ## 下一期
 
