@@ -103,6 +103,7 @@ const Notch = (() => {
     const e = el('span', 'num', text);
     e.dataset.state = state;
     if (zero) e.dataset.zero = '';
+    if (text.length > 2) e.dataset.long = '';
     box.append(e);
     if (!still()) once(e, 'in', 400);
   }

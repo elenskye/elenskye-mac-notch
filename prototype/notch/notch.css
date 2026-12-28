@@ -61,7 +61,7 @@
 #notch:not([data-open=no]) #panel { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .22s .1s, transform .42s var(--ease), visibility 0s; }
 
 #pairs button { display: flex; align-items: center; gap: 12px; width: calc(100% - 36px); height: 46px; margin: 0 18px; border-bottom: 1px solid var(--line); font: 600 21px/1 var(--serif); }
-#pairs button > span { padding-top: 3px; }
+#pairs button > span:not(.dot) { padding-top: 3px; }
 #pairs .word { font: 400 14px/1 var(--sans); color: var(--soft); padding: 0; }
 #pairs .go { margin-inline-start: auto; }
 svg.pair { stroke: var(--signal); }
@@ -124,9 +124,11 @@ svg.pair { stroke: var(--signal); }
   .counts button { gap: 7px; }
   #intake { flex-direction: column; align-items: flex-end; gap: 0; }
   #intake .n { font-size: 78px; line-height: 66px; height: 66px; }
+  #intake .n:has(.num[data-long]) { font-size: 58px; }
+  #sources .rest { gap: 5px !important; }
   .log { padding-inline: 10px 12px; }
   #calls li { grid-template-columns: 17px 76px minmax(0, 1fr) 14px 42px; column-gap: 7px; }
-  #unsure > * { grid-template-columns: 17px 76px minmax(0, 1fr) 42px; column-gap: 7px; }
+  #unsure > * { grid-template-columns: 17px 90px minmax(0, 1fr) 42px; column-gap: 7px; }
 }
 
 /* 减少动效：全部直接换到最终的样子 */
