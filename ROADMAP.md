@@ -7,7 +7,7 @@
 | 期 | 做什么 | 交付 | 状态 |
 | --- | --- | --- | --- |
 | P0 | 对齐需求、建仓库、摆视觉方向 | `docs/decisions.md`、`prototype/directions/` | 需求已定；视觉方向待站主挑 |
-| P1 | 竞品反证、接口证据、立项建议 | `docs/research/` | 未开始 |
+| P1 | 竞品反证、接口证据、立项建议 | `docs/research/` | 已完成；建议缩小范围，等站主定 |
 | P2 | 产品和架构文档 | `docs/product.md`、`docs/architecture.md` | 未开始 |
 | P3 | 高还原原型、收尾 | `prototype/notch/`、云端画布 | 未开始 |
 

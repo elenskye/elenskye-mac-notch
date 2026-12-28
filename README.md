@@ -8,7 +8,7 @@
 
 | 是什么 | 在哪 | 状态 |
 | --- | --- | --- |
-| 竞品反证和立项建议 | `docs/research/` | P1 |
+| 竞品反证、接口证据、立项建议 | `docs/research/` | 已完成（P1） |
 | 产品和架构文档 | `docs/product.md`、`docs/architecture.md` | P2 |
 | 可交互原型的源文件 | `prototype/notch/` | P3 |
 | 视觉方向 | `prototype/directions/` | 进行中 |
