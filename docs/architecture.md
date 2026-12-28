@@ -223,7 +223,7 @@ Mac Notch 不连任何 App、不开端口、不联网。三个来源都不知道
 
 ### 辅助功能
 
-跟随「减少动态效果」「降低透明度」「增强对比度」。开了[「不以颜色区分」](https://developer.apple.com/documentation/appkit/nsworkspace/accessibilitydisplayshoulddifferentiatewithoutcolor)时，圆点里加 Agent 的首字母：平时圆点只靠颜色分家，这是文档点名不该只用颜色的情形。
+跟随「减少动态效果」「降低透明度」「增强对比度」。开了[「不以颜色区分」](https://developer.apple.com/documentation/appkit/nsworkspace/accessibilitydisplayshoulddifferentiatewithoutcolor)时，圆点里加两个字母（`product.md`）：平时圆点只靠颜色分家，这是文档点名不该只用颜色的情形。
 
 ### 截图和共享屏幕
 

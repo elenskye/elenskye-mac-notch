@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>Mac Notch 原型</title>
+<meta name="claude:search" content="一个 Mac 刘海工具的可交互网页原型：模拟的 MacBook 桌面、菜单栏和刘海，两侧显示最近用过工具的 Agent 圆点和等待处理的数字，悬停或点击展开成黑色面板。下方有演示用的控制台，可切换场景、触发事件、切到全屏或无刘海屏、减少动效。数据全是模拟的。类似灵动岛的刘海面板。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Newsreader:opsz,wght@6..72,200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="desk.css">
+<link rel="stylesheet" href="notch.css">
+</head>
+<body>
+<main id="mac" data-screen="desk">
+  <div id="screen">
+    <svg class="wall" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b5a4c"/><stop offset="1" stop-color="#8a705a"/></linearGradient>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f665c"/><stop offset="1" stop-color="#565a58"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d5958"/><stop offset="1" stop-color="#3a494c"/></linearGradient>
+        <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33454a"/><stop offset="1" stop-color="#24343a"/></linearGradient>
+        <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2f35"/><stop offset="1" stop-color="#152227"/></linearGradient>
+      </defs>
+      <path fill="url(#g0)" d="M0 0h1600v900H0z"/>
+      <circle cx="1240" cy="330" r="86" fill="#d9b58c" opacity=".55"/>
+      <path fill="url(#g1)" d="M0 452C220 400 380 474 640 446s420-66 640-26 260 22 320 8v472H0z"/>
+      <path fill="url(#g2)" d="M0 560c180 30 360-44 600-22s420 66 640 26 280-34 360-14v350H0z"/>
+      <path fill="url(#g3)" d="M0 668c240-46 420 34 680 16s400-62 600-32 240 30 320 16v232H0z"/>
+      <path fill="url(#g4)" d="M0 780c200 24 420-40 700-14s460 40 900-8v142H0z"/>
+    </svg>
+
+    <div id="menubar" aria-hidden="true">
+      <div class="menus"><b id="front">文稿</b><span>文件</span><span>编辑</span><span>显示</span><span>窗口</span></div>
+      <div class="extras">
+        <span id="clock"></span>
+        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="5.8" cy="5.8" r="4.6"/><path d="M9.3 9.3L13 13"/></svg>
+        <svg width="17" height="13" viewBox="0 0 17 13"><path d="M1 4.6a10.6 10.6 0 0 1 15 0M3.9 7.6a6.5 6.5 0 0 1 9.2 0M8.5 11h.01"/></svg>
+        <svg width="26" height="13" viewBox="0 0 26 13"><rect x=".6" y=".6" width="21.8" height="11.8" rx="3.4"/><path d="M4 4v5h11V4z" fill="currentColor"/><path d="M24.6 4.6v3.8"/></svg>
+      </div>
+    </div>
+
+    <div id="hardware" aria-hidden="true"></div>
+
+    <!-- 产品界面：从这里到 #notch 结束 -->
+    <section id="notch" aria-label="Mac Notch" data-open="no" data-empty="yes">
+      <button id="strip" type="button" aria-expanded="false" aria-controls="panel">
+        <span id="dots"></span>
+        <span id="total"></span>
+        <span id="cost"></span>
+      </button>
+      <div id="panel" inert>
+        <div id="pairs"></div>
+        <div class="body">
+          <div id="sources"></div>
+          <div class="counts">
+            <button id="intake" type="button" data-app="pith"><small>入库</small><span class="n"></span></button>
+            <button id="review" type="button" data-app="pith"><small>待核对</small><span class="n"></span></button>
+          </div>
+        </div>
+        <div class="log">
+          <ol id="calls" aria-label="最近动态"></ol>
+          <div id="unsure" aria-label="说不准的"></div>
+        </div>
+      </div>
+      <i id="held" aria-hidden="true"></i>
+    </section>
+
+    <div id="windows"></div>
+    <div id="full" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</main>
+
+<!-- 演示用的控制台，不是产品界面 -->
+<aside id="deck" aria-label="演示控制台">
+  <header>
+    <h1>Mac Notch 原型</h1>
+    <p>模拟数据，未接入真实信号，不代表真实 macOS 体验</p>
+  </header>
+  <nav id="tabs" aria-label="控制台分组"></nav>
+  <div id="groups"></div>
+</aside>
+
+<script src="model.js"></script>
+<script src="notch.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
